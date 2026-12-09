@@ -1,0 +1,17 @@
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+
+# Local editor state
+.idea/
+.vscode/
+.obsidian/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+

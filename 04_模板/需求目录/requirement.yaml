@@ -1,0 +1,41 @@
+schema_version: 2
+id: '{{REQ_ID}}'
+title: '{{TITLE}}'
+status: DRAFT
+created_at: '{{CREATED_AT}}'
+updated_at: '{{CREATED_AT}}'
+owners: []
+source:
+  system: '{{SOURCE_SYSTEM}}'
+  external_id: null
+  source_url: null
+  received_at: '{{CREATED_AT}}'
+  legacy_paths: []
+capture_events: []
+source_versions: []
+current_source_version: null
+scope:
+  type: PENDING_SCOPE
+  tenant_codes:
+    - PENDING_SCOPE
+  product_line_codes:
+    - PENDING_SCOPE
+  scope_note: 待确认租户与产品线范围
+classification:
+  domains: []
+  menus: []
+relations:
+  parent_requirement_ids: []
+  related_requirement_ids: []
+  case_ids: []
+  domain_standard_ids: []
+  delivery_versions: []
+governance:
+  decision_status: OPEN
+  decision_owner: null
+  last_reviewed_at: null
+migration:
+  status: NOT_STARTED
+  legacy_paths: []
+  mapping_notes: []
+

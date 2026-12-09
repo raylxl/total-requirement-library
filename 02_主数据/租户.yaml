@@ -1,0 +1,29 @@
+schema_version: 1
+updated: '2026-12-09'
+source: total-case-library/schemas/主数据.yaml
+scope_tokens:
+  - ALL
+  - PENDING_SCOPE
+tenants:
+  - code: T-CCE
+    slug: cold-chain-express
+    name: 冷链快运
+    aliases:
+      - 快运
+    status: ACTIVE
+  - code: T-CCW
+    slug: cold-chain-cloud-warehouse
+    name: 冷链云仓
+    aliases:
+      - 仓链
+    status: ACTIVE
+  - code: T-FIN
+    slug: finance-center
+    name: 财务中心
+    aliases: []
+    status: ACTIVE
+notes:
+  - 租户编码是需求范围唯一可引用的稳定标识。
+  - 旧名仅用于迁移识别，不得在新需求中继续使用。
+  - 未确认租户范围使用 PENDING_SCOPE，不得默认 ALL。
+

@@ -1,0 +1,225 @@
+schema_version: 2
+id: REQ-20261209-001
+title: 冷链云仓-平台价格
+status: IN_REVIEW
+created_at: '2026-12-09T17:00:00+08:00'
+updated_at: '2026-12-09T17:16:22+08:00'
+owners: []
+source:
+  system: 蓝湖
+  external_id: 11.30_v2
+  source_url: null
+  received_at: '2026-12-09T17:00:00+08:00'
+  legacy_paths:
+  - 财务需求2026_云仓_平台价格_10.？_v1.md
+  - 财务需求2026_云仓_平台价格_10.？_v2.md
+  - 财务需求2026_云仓_平台价格_10.？_v3.md
+  - 财务需求2026_云仓_平台价格_11.30_v2.md
+capture_events:
+- id: CAP-20261209-001
+  captured_at: '2026-12-09T17:00:00+08:00'
+  source_url: null
+  external_version_id: 11.30_v2
+  candidate_path: 过程材料/采集核查/CAP-20261209-001_财务需求2026_云仓_平台价格_11.30_v2.md
+  content_sha256: 4332a462bd3d19b9e4d9ac3fa65233c437f54874af6015c11aa78337be914557
+  normalized_sha256: 0497b11e50dd031f200c62e322f14c20ac747453961cd6054cd2f170857eedcb
+  image_manifest_sha256: fe9d473d68b47b97bbbe00d6c1135c3ee9e2619e9ad5e81ad68b40e8fb4fe52a
+  attachment_manifest_sha256: 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570
+  result: INITIAL
+  compared_to_version: null
+  promoted_version: SV-20261209-001
+  note: 版本核对后确认作为现行原文；10月v1/v2/v3登记为历史路径；11.30_v2与10月v3存在内容与权限口径差异，不伪造直接版本继承关系
+source_versions:
+- id: SV-20261209-001
+  external_version_id: 11.30_v2
+  captured_at: '2026-12-09T17:00:00+08:00'
+  source_url: null
+  original_path: 原文与附件/原始需求/2026-12-09_蓝湖_11.30_v2.md
+  image_dir: 原文与附件/图片/SV-20261209-001
+  attachment_dir: null
+  content_sha256: 4332a462bd3d19b9e4d9ac3fa65233c437f54874af6015c11aa78337be914557
+  normalized_sha256: 0497b11e50dd031f200c62e322f14c20ac747453961cd6054cd2f170857eedcb
+  image_manifest_sha256: fe9d473d68b47b97bbbe00d6c1135c3ee9e2619e9ad5e81ad68b40e8fb4fe52a
+  attachment_manifest_sha256: 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570
+  compare_result: INITIAL
+  note: 版本核对后确认作为现行原文；10月v1/v2/v3登记为历史路径；11.30_v2与10月v3存在内容与权限口径差异，不伪造直接版本继承关系
+current_source_version: SV-20261209-001
+scope:
+  type: TENANT_PRODUCT
+  tenant_codes:
+  - T-CCW
+  product_line_codes:
+  - PL-FIN
+  scope_note: 本需求仅适用于冷链云仓租户 T-CCW；所属财务产品线可覆盖多个租户，但不据此自动扩大本需求的租户范围
+classification:
+  domains:
+  - 冷链云仓
+  - 冷链财务管理
+  menus:
+  - 平台价格
+relations:
+  parent_requirement_ids: []
+  related_requirement_ids: []
+  case_ids:
+  - TC-FIN-000001
+  - TC-FIN-000002
+  - TC-FIN-000003
+  - TC-FIN-000004
+  - TC-FIN-000005
+  - TC-FIN-000006
+  - TC-FIN-000007
+  - TC-FIN-000008
+  - TC-FIN-000009
+  - TC-FIN-000010
+  - TC-FIN-000011
+  - TC-FIN-000012
+  - TC-FIN-000013
+  - TC-FIN-000014
+  - TC-FIN-000015
+  - TC-FIN-000016
+  - TC-FIN-000017
+  - TC-FIN-000018
+  - TC-FIN-000019
+  - TC-FIN-000020
+  - TC-FIN-000021
+  - TC-FIN-000022
+  - TC-FIN-000023
+  - TC-FIN-000024
+  - TC-FIN-000025
+  - TC-FIN-000026
+  - TC-FIN-000027
+  - TC-FIN-000028
+  - TC-FIN-000029
+  - TC-FIN-000030
+  - TC-FIN-000031
+  - TC-FIN-000032
+  - TC-FIN-000033
+  - TC-FIN-000034
+  - TC-FIN-000035
+  - TC-FIN-000036
+  - TC-FIN-000037
+  - TC-FIN-000038
+  - TC-FIN-000039
+  - TC-FIN-000040
+  - TC-FIN-000041
+  - TC-FIN-000042
+  - TC-FIN-000043
+  - TC-FIN-000044
+  - TC-FIN-000045
+  - TC-FIN-000046
+  - TC-FIN-000047
+  - TC-FIN-000048
+  - TC-FIN-000049
+  - TC-FIN-000050
+  - TC-FIN-000051
+  - TC-FIN-000052
+  - TC-FIN-000053
+  - TC-FIN-000054
+  - TC-FIN-000055
+  - TC-FIN-000056
+  - TC-FIN-000057
+  - TC-FIN-000058
+  - TC-FIN-000059
+  - TC-FIN-000060
+  - TC-FIN-000061
+  - TC-FIN-000062
+  - TC-FIN-000063
+  - TC-FIN-000064
+  - TC-FIN-000065
+  - TC-FIN-000066
+  - TC-FIN-000067
+  - TC-FIN-000068
+  - TC-FIN-000069
+  - TC-FIN-000070
+  - TC-FIN-000071
+  - TC-FIN-000072
+  - TC-FIN-000073
+  - TC-FIN-000074
+  - TC-FIN-000075
+  - TC-FIN-000076
+  - TC-FIN-000077
+  - TC-FIN-000078
+  - TC-FIN-000079
+  - TC-FIN-000080
+  - TC-FIN-000081
+  - TC-FIN-000082
+  - TC-FIN-000083
+  - TC-FIN-000084
+  - TC-FIN-000085
+  - TC-FIN-000086
+  - TC-FIN-000087
+  - TC-FIN-000088
+  - TC-FIN-000089
+  - TC-FIN-000090
+  - TC-FIN-000091
+  - TC-FIN-000092
+  - TC-FIN-000093
+  - TC-FIN-000094
+  - TC-FIN-000095
+  - TC-FIN-000096
+  - TC-FIN-000097
+  - TC-FIN-000098
+  - TC-FIN-000099
+  - TC-FIN-000100
+  - TC-FIN-000101
+  - TC-FIN-000102
+  - TC-FIN-000103
+  - TC-FIN-000104
+  - TC-FIN-000105
+  - TC-FIN-000106
+  - TC-FIN-000107
+  - TC-FIN-000108
+  - TC-FIN-000109
+  - TC-FIN-000110
+  - TC-FIN-000111
+  - TC-FIN-000112
+  - TC-FIN-000113
+  - TC-FIN-000114
+  - TC-FIN-000115
+  - TC-FIN-000116
+  - TC-FIN-000117
+  - TC-FIN-000118
+  - TC-FIN-000119
+  - TC-FIN-000120
+  - TC-FIN-000121
+  - TC-FIN-000122
+  - TC-FIN-000123
+  - TC-FIN-000124
+  - TC-FIN-000125
+  - TC-FIN-000126
+  - TC-FIN-000127
+  - TC-FIN-000128
+  - TC-FIN-000129
+  - TC-FIN-000130
+  - TC-FIN-000131
+  - TC-FIN-000132
+  - TC-FIN-000133
+  - TC-FIN-000134
+  - TC-FIN-000135
+  - TC-FIN-000136
+  - TC-FIN-000137
+  - TC-FIN-000138
+  - TC-FIN-000139
+  - TC-FIN-000140
+  - TC-FIN-000141
+  - TC-FIN-000142
+  - TC-FIN-000143
+  - TC-FIN-000144
+  - TC-FIN-000145
+  - TC-FIN-000146
+  domain_standard_ids:
+  - STD-PLATFORM-PRICE
+  delivery_versions: []
+governance:
+  decision_status: OPEN
+  decision_owner: null
+  last_reviewed_at: null
+migration:
+  status: MAPPED
+  legacy_paths:
+  - 财务需求2026_云仓_平台价格_10.？_需求理解说明_v1.md
+  - 财务需求2026_云仓_平台价格_10.？_需求理解说明_v2.md
+  mapping_notes:
+  - 旧目录 D:\tester\ZCodetest\需求用例库\需求文档 未移动；10月v1/v2/v3作为历史原文路径登记，11.30_v2作为现行原文，不建立未经验证的直接版本继承关系。
+  - 旧理解说明v1/v2已复制到过程材料/推导与校验/；旧域标准《平台价格_用例编写标准_v1.md》已迁入07_域标准/平台价格_用例编写标准.md，正文旧短ID须经total-case-library的legacy_ids映射。
+  - total-case-library的146条TC-FIN-*已关联；其source为财务需求2026_云仓_平台价格_11.30_v1，现存覆盖须对11.30_v2做影响复核。

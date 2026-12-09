@@ -1,0 +1,39 @@
+schema_version: 1
+updated: '2026-12-09'
+status: ACTIVE
+source: 用户确认（2026-12-09）
+owner: null
+scope_tokens:
+  - ALL
+  - PENDING_SCOPE
+product_lines:
+  - code: PL-FIN
+    slug: finance
+    name: 财务产品线
+    aliases:
+      - 财务
+    status: ACTIVE
+    tenant_scope: MULTI_TENANT
+    tenant_codes: []
+    tenant_assignment: REQUIREMENT_LEVEL
+    owner: null
+    source: 用户确认（2026-12-09）
+    effective_from: '2026-12-09'
+required_fields:
+  - code
+  - slug
+  - name
+  - status
+  - tenant_scope
+  - tenant_codes
+  - tenant_assignment
+  - owner
+  - source
+notes:
+  - 财务产品线可覆盖多个租户，但不自动等同于全部租户。
+  - 每条需求的实际租户范围由 requirement.yaml 的 scope.tenant_codes 明确。
+  - tenant_codes 为空表示产品线未预置租户清单，具体适用范围按需求登记。
+  - 系统一级菜单和模块名称不得直接作为产品线。
+  - 未确认产品线范围使用 PENDING_SCOPE，不得默认 ALL。
+  - 立项后只补充 values/source/owner，不改变本文件结构。
+

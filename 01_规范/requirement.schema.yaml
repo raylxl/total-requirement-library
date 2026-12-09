@@ -1,0 +1,117 @@
+schema_version: 2
+required:
+  - schema_version
+  - id
+  - title
+  - status
+  - created_at
+  - updated_at
+  - owners
+  - source
+  - capture_events
+  - source_versions
+  - current_source_version
+  - scope
+  - classification
+  - relations
+  - governance
+  - migration
+
+status_values:
+  - DRAFT
+  - IN_REVIEW
+  - APPROVED
+  - IMPLEMENTED
+  - CLOSED
+  - ARCHIVED
+
+required_files:
+  - requirement.yaml
+  - README.md
+  - 需求理解说明.md
+  - 变更记录.md
+  - 用例与验证关联.md
+  - 过程材料
+  - 原文与附件
+  - 原文与附件/原始需求
+  - 原文与附件/图片
+  - 原文与附件/附件
+  - 原文与附件/来源清单.md
+
+source:
+  required:
+    - system
+    - source_url
+    - external_id
+    - received_at
+    - legacy_paths
+
+capture_events:
+  item_required:
+    - id
+    - captured_at
+    - source_url
+    - external_version_id
+    - candidate_path
+    - content_sha256
+    - normalized_sha256
+    - image_manifest_sha256
+    - attachment_manifest_sha256
+    - result
+    - compared_to_version
+    - promoted_version
+    - note
+  result_values:
+    - INITIAL
+    - NO_CONTENT_CHANGE
+    - METADATA_ONLY
+    - ATTACHMENT_CHANGED
+    - CONTENT_CHANGED
+
+source_versions:
+  item_required:
+    - id
+    - external_version_id
+    - captured_at
+    - source_url
+    - original_path
+    - image_dir
+    - attachment_dir
+    - content_sha256
+    - normalized_sha256
+    - image_manifest_sha256
+    - attachment_manifest_sha256
+    - compare_result
+    - note
+  compare_result_values:
+    - INITIAL
+    - ATTACHMENT_CHANGED
+    - CONTENT_CHANGED
+
+scope:
+  type_values:
+    - TENANT_PRODUCT
+    - TENANT_COMMON
+    - CROSS_TENANT_PLATFORM
+    - PRODUCT_COMMON
+    - PENDING_SCOPE
+  tenant_values_source: 02_主数据/租户.yaml
+  product_line_values_source: 02_主数据/产品线.yaml
+  reserved_values:
+    - ALL
+    - PENDING_SCOPE
+
+relations:
+  domain_standard_id_pattern: '^STD-[A-Z0-9][A-Z0-9-]*$'
+
+migration:
+  required:
+    - status
+    - legacy_paths
+    - mapping_notes
+  status_values:
+    - NOT_STARTED
+    - IN_PROGRESS
+    - MAPPED
+    - COMPLETED
+
